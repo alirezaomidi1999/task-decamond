@@ -1,0 +1,22 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  gap: 3rem;
+  width: 300px;
+  margin: 100px auto;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 1rem;
+  .inp-phonenumber {
+    padding: 20px 0;
+  }
+  h2 {
+    margin-bottom: 30px;
+  }
+  .error {
+    color: red;
+    font-size: 0.875rem;
+  }
+}
